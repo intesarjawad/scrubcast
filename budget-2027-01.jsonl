@@ -4,3 +4,6 @@
 {"sent_at":"2027-01-01T21:42:06.699197Z","point_id":"cape","status":"fetched","cost_units":344.4,"remaining_units":255.6,"cost_mismatch":false}
 {"sent_at":"2027-01-01T21:43:06.699456Z","point_id":"vandenberg","status":"fetched","cost_units":344.4,"remaining_units":255.6,"cost_mismatch":false}
 {"sent_at":"2027-01-01T21:43:07.958138Z","point_id":"location-26","status":"fetched","cost_units":214.2,"remaining_units":41.400024,"cost_mismatch":false}
+{"sent_at":"2027-01-02T10:24:28.545423Z","point_id":"cape","status":"fetched","cost_units":344.4,"remaining_units":255.6,"cost_mismatch":false}
+{"sent_at":"2027-01-02T10:25:28.545984Z","point_id":"vandenberg","status":"fetched","cost_units":344.4,"remaining_units":255.6,"cost_mismatch":false}
+{"sent_at":"2027-01-02T10:25:29.733322Z","point_id":"location-26","status":"fetched","cost_units":214.2,"remaining_units":41.400024,"cost_mismatch":false}
